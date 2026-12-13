@@ -1,0 +1,23 @@
+# Sanitized portfolio registry; implementation status requires verification.
+products:
+  - id: xpay
+    domain: xpay.expert
+    purpose: Payment orchestration and intelligence
+    repositories:
+      backend: https://github.com/GenesisAlpha/xpay-backend
+      frontend: https://github.com/GenesisAlpha/xpay-frontend
+      checkout: https://github.com/GenesisAlpha/xpay-checkout
+    state: release_candidate_reported
+  - id: mbway
+    domain: mbway.pro
+    purpose: License billing and scoped payment routes
+    state: migration_pending
+  - id: pixbrasil
+    domain: pixbrasil.org
+    purpose: Independent PIX financial platform
+    state: development_reported
+  - id: depix-center
+    domain: depix.center
+    purpose: Future product scope pending
+    state: discovery
+

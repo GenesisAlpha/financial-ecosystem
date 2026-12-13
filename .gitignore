@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.dump
+*.backup
+*.sql.gz
+secrets/
+backups/
+logs/
+reports/private/
+
