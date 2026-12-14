@@ -15,7 +15,9 @@ products:
   - id: pixbrasil
     domain: pixbrasil.org
     purpose: Independent PIX financial platform
-    state: development_reported
+    repositories:
+      platform: https://github.com/GenesisAlpha/pixbrasil-platform
+    state: frontend_deployed_backend_pending
   - id: depix-center
     domain: depix.center
     purpose: Future product scope pending
