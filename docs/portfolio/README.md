@@ -24,3 +24,6 @@ TARGET = intenção aprovada; PROPOSAL = proposta não aprovada; CODE = código 
 ## Ordem
 P0: confirmar arquitetura e significado das contas; XPAY homologação e PiXBrasil fundação independente; MBWAY migração de API e validação das licenças sem alterar âmbito. P1: decidir interfaces entre produtos. DePiX e PagarPix ficam em discovery até aprovação. Antigravity deve receber a versão ratificada; Hermes apenas depois de inventário, runbooks e handover.
 
+## XPAY control plane update
+- [Administrative control plane](XPAY-CONTROL-PLANE.md)
+- [ADR-0003 — Founder direction](../../decisions/ADR-0003-XPAY-CONTROL-PLANE.md)

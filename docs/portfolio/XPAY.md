@@ -15,3 +15,5 @@ Main backend: Express/TS/Prisma, módulos merchant, auth, checkout, payments, ro
 [Relatório final Mission 003](https://github.com/GenesisAlpha/xpay-backend/blob/mission-003-gold/docs/releases/FINAL-MISSION-003-REPORT.md)
 [Planos](https://github.com/GenesisAlpha/xpay-backend/blob/mission-003-gold/docs/PLANS-AND-LICENSES.md) · [Observer](https://github.com/GenesisAlpha/xpay-backend/blob/mission-003-gold/docs/OBSERVER-ARCHITECTURE.md) · [Orchestrator](https://github.com/GenesisAlpha/xpay-backend/blob/mission-003-gold/docs/ORCHESTRATOR-ARCHITECTURE.md)
 
+## Control plane direction — 2026-12-14
+See [XPAY Control Plane](XPAY-CONTROL-PLANE.md) and [ADR-0003](../../decisions/ADR-0003-XPAY-CONTROL-PLANE.md) for the latest Founder direction on administrator-managed Observer, multi-account routing, licenses, commissions and preserving the existing pilot. This is target architecture, not implemented status.
