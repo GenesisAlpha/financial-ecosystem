@@ -49,3 +49,8 @@ flowchart TD
 ## Evidências e estado
 
 PROPOSED, REPORTED, VERIFIED, BLOCKED e SUPERSEDED são estados distintos. A publicação deste documento não comprova deployments nem autoriza alterações de produção. Consultar as fontes de produto e confirmar o estado antes de agir. A edição operacional completa deve permanecer privada.
+
+## Portfolio Alignment — 13/12/2026
+
+[Revisão transversal dos cinco produtos, modelo de contas, fluxos e evidências](docs/portfolio/README.md). Consultar este índice e o [ADR-0002](decisions/ADR-0002-PORTFOLIO-ALIGNMENT.md) antes de iniciar novas missões. PagarPix.org foi acrescentado ao registo em discovery. As propostas ainda requerem ratificação; não constituem alteração da infraestrutura ou autorização de produção.
+

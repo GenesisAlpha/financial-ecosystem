@@ -1,25 +1,46 @@
-# Sanitized portfolio registry; implementation status requires verification.
+# Portfolio baseline 2026-12-13; target does not imply live verification.
 products:
   - id: xpay
     domain: xpay.expert
     purpose: Payment orchestration and intelligence
+    audience: [merchant, business, integrator]
     repositories:
       backend: https://github.com/GenesisAlpha/xpay-backend
       frontend: https://github.com/GenesisAlpha/xpay-frontend
       checkout: https://github.com/GenesisAlpha/xpay-checkout
-    state: release_candidate_reported
+    dossier: docs/portfolio/XPAY.md
+    state: release_candidate_draft_staging_pending
   - id: mbway
     domain: mbway.pro
     purpose: License billing and scoped payment routes
-    state: migration_pending
+    audience: [merchant, business]
+    repositories:
+      backend: https://github.com/GenesisAlpha/mbway.pro-backend
+      frontend: https://github.com/GenesisAlpha/mbway.pro-frontend
+    dossier: docs/portfolio/MBWAY.md
+    state: license_release_and_api_migration_pending
+    scope_initial: licenses_only
   - id: pixbrasil
     domain: pixbrasil.org
-    purpose: Independent PIX financial platform
+    purpose: Independent PIX financial experience
+    audience: [personal, business]
+    segment_proposed: select
     repositories:
       platform: https://github.com/GenesisAlpha/pixbrasil-platform
-    state: frontend_deployed_backend_pending
+    dossier: docs/portfolio/PIXBRASIL.md
+    state: frontend_ready_dedicated_backend_baseline_pending
   - id: depix-center
     domain: depix.center
-    purpose: Future product scope pending
-    state: discovery
+    purpose_proposed: Digital asset specialist
+    repositories:
+      frontend: https://github.com/GenesisAlpha/depix-frontend
+      backend: https://github.com/GenesisAlpha/depix-backend
+    dossier: docs/portfolio/DEPIX.md
+    state: discovery_empty_repos
+  - id: pagarpix
+    domain: pagarpix.org
+    purpose_proposed: Simple payment experience
+    repositories: {}
+    dossier: docs/portfolio/PAGARPIX.md
+    state: discovery_source_recovery
 
