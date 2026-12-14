@@ -1,0 +1,12 @@
+# ADR-0004 — XPAY commercial permissions, all-inclusive fees, own billing and communications
+Date: 2026-12-14. Status: Founder direction recorded; technical proposals and release gates pending. Sanitized public edition.
+
+## Decisions
+- Licenses are permissions to use specific routes, payment methods, currencies or combinations; grants may be free or paid, scoped to merchant/Store and subject to eligibility. Plans group entitlements and do not confer financial authorization.
+- Merchant-facing transaction pricing is an all-inclusive XPAY fee, including provider costs. Net = gross minus XPAY fee; never deduct provider cost again. Pending settlement, actual settlement, balance and payout reflect the applicable net amount, not the gross. Admin may see actual/estimated provider costs and margin when known. Merchant API/UI/export/webhooks hide internal account aliases, provider routing and cost breakdown, except disclosures required by law, contract or payment-method UX.
+- Separate XPAY own-revenue billing from merchant processing and funds. Dedicated commercial collection route for license orders. Initial manual PIX (static QR/random key), EUR IBAN and USDT methods are candidates for rapid launch after beneficiary/rail verification. Merchant declares payment, admin receives Telegram notification and reviews independent evidence before release. Email-assisted reconciliation is optional; an email or merchant assertion alone cannot authorize grant.
+- Admin-managed scheduled communications (popups, banners, notices) for merchant audiences, routes, availability and announcements. Targeting, scheduling, frequency and audit required; messages never grant entitlements or override runtime eligibility.
+- Preserve existing production pilot, credentials, webhooks, and historical transaction terms; no changes authorized here. Prior Stripe priority and MBWAY scope preserved.
+
+## Open decisions
+License price/validity, grant scope and stacking, fee rates/rounding and refund treatment, actual approved receiving accounts, FX quote rules, crypto network and finality, merchant onboarding and contract obligations. Proposed model and implementation details in [commercial specification](../docs/portfolio/XPAY-COMMERCIAL-BILLING.md) and [communications specification](../docs/portfolio/XPAY-MERCHANT-COMMUNICATIONS.md). ADR-0004 refines ADR-0003 fee visibility and billing; all other decisions remain.

@@ -17,3 +17,6 @@ Main backend: Express/TS/Prisma, módulos merchant, auth, checkout, payments, ro
 
 ## Control plane direction — 2026-12-14
 See [XPAY Control Plane](XPAY-CONTROL-PLANE.md) and [ADR-0003](../../decisions/ADR-0003-XPAY-CONTROL-PLANE.md) for the latest Founder direction on administrator-managed Observer, multi-account routing, licenses, commissions and preserving the existing pilot. This is target architecture, not implemented status.
+
+## Commercial clarification — 2026-12-14
+[ADR-0004](../../decisions/ADR-0004-XPAY-COMMERCIAL-BILLING-COMMUNICATIONS.md) records the Founder direction on scoped licenses, all-inclusive XPAY fees, own-revenue billing and scheduled merchant communications. See [Commercial and billing](XPAY-COMMERCIAL-BILLING.md) and [Merchant Communications](XPAY-MERCHANT-COMMUNICATIONS.md). Existing production terms, credentials and endpoints remain unchanged.

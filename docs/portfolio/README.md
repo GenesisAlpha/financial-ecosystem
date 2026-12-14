@@ -27,3 +27,6 @@ P0: confirmar arquitetura e significado das contas; XPAY homologação e PiXBras
 ## XPAY control plane update
 - [Administrative control plane](XPAY-CONTROL-PLANE.md)
 - [ADR-0003 — Founder direction](../../decisions/ADR-0003-XPAY-CONTROL-PLANE.md)
+
+## Commercial clarification — 2026-12-14
+[ADR-0004](../../decisions/ADR-0004-XPAY-COMMERCIAL-BILLING-COMMUNICATIONS.md) records the Founder direction on scoped licenses, all-inclusive XPAY fees, own-revenue billing and scheduled merchant communications. See [Commercial and billing](XPAY-COMMERCIAL-BILLING.md) and [Merchant Communications](XPAY-MERCHANT-COMMUNICATIONS.md). Existing production terms, credentials and endpoints remain unchanged.
