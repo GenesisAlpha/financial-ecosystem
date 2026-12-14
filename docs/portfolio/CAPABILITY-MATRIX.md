@@ -20,7 +20,7 @@ Legenda: T target/direção; P proposta; C código observado ou descrito em font
 | KYC/KYB e risco | T/C | T/C a validar | T/H | P obrigatório conforme atividade | P |
 | Admin/backoffice | C | C | H/C frontend | U | U |
 | IA assistiva | C parcial/candidato | P | não comprovada | P | P |
-| Repositórios | 3, main + draft | 2, main + drafts | 1, código herdado | 2 vazios | por localizar |
+| Repositórios | 3, main + draft | 2, main + drafts | 1, código herdado | 2 vazios | 1, documentação de discovery |
 
 ## Reutilização correta
 Reutilizar componentes UI, bibliotecas de SDK, especificações de eventos, testes, padrões de segurança, monitorização e infra como código. Não partilhar ledger, chaves financeiras, base física ou login global por omissão. O único contrato interproduto já orientado é MBWAY–XPAY no escopo inicial de licenças; nenhuma ligação automática PiXBrasil–DePiX–PagarPix. O consumidor de uma API mantém o seu próprio âmbito e reconcilia referências, não lê tabelas internas do outro produto.

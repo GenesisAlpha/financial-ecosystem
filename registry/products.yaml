@@ -40,7 +40,8 @@ products:
   - id: pagarpix
     domain: pagarpix.org
     purpose_proposed: Simple payment experience
-    repositories: {}
+    repositories:
+      platform: https://github.com/GenesisAlpha/pagarpix-platform
     dossier: docs/portfolio/PAGARPIX.md
-    state: discovery_source_recovery
+    state: discovery_repository_initialized_source_recovery_pending
 

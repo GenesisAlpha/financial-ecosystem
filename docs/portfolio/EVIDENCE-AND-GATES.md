@@ -11,7 +11,7 @@ Escopo: metadados GitHub, árvores main/candidatos, documentos selecionados, PRs
 | pixbrasil-platform | ecd94b97000e | auditoria e plano VPS; sem PR aberto observado |
 | depix-frontend | empty | discovery |
 | depix-backend | empty | discovery |
-| PagarPix | unknown | recuperar código/decisões |
+| pagarpix-platform | 549d4b18e16c | documentação de discovery; recuperar código/decisões |
 Os três projetos XPAY, ambos MBWAY e PiXBrasil já estão na GenesisAlpha. PRs de XPAY ainda draft; relatório final da Mission 003 indica não merge e necessidade de preview seguro e staging.
 ## Hosting e dados
 Frontends XPAY, checkout, MBWAY, PiXBrasil portal e admin: deployments production READY e domínios de produto verificados no painel consultado; READY não comprova autenticação/API/fluxo financeiro. MBWAY API continua serverless na origem. Runtime da VPS e XPAY DB efetiva não foram confirmados nesta revisão. A base de dados dedicada MBWAY tem fundação e migrações iniciais; evoluções de licenças precisam validação. A instalação limpa PiXBrasil ainda precisa de baseline e migrations (catálogo consultado; sem schema aplicacional nas áreas inspecionadas). Não ativar contra a DB antiga. DePiX/PagarPix DB e runtime desconhecidos.

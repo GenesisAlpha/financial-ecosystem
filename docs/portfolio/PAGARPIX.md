@@ -1,5 +1,5 @@
 # PagarPix.org — Discovery complementar
-Incluído pelo Founder no portefólio em 13/12/2026. Não foi encontrado repositório canónico atual na GenesisAlpha ou na conta MGJ consultada. O domínio não pôde ser inspecionado nesta revisão; o histórico de código e contratos deve ser recuperado. Não concluir inexistência do produto ou ausência de outras cópias.
+Incluído pelo Founder no portefólio em 13/12/2026. Após a revisão inicial, foi criado o repositório canónico [GenesisAlpha/pagarpix-platform](https://github.com/GenesisAlpha/pagarpix-platform), com documentação de discovery. Código histórico ainda por recuperar. O domínio não pôde ser inspecionado nesta revisão; o histórico de código e contratos deve ser recuperado. Não concluir inexistência do produto ou ausência de outras cópias.
 ## Alternativas para não duplicar PiXBrasil
 A — camada de pagamento/links para pequenos negócios, pagador convidado e merchant/criador autenticado, com processamento delegado via contrato a motor autorizado.
 B — produto de iniciação/pagamento Pix via parceiro apropriado; exige definição jurídica e técnica distinta de cobrança.
@@ -10,5 +10,5 @@ Merchant elegível → cria pedido/QR/link simples → pagador abre link sem reg
 ## Perfis candidatos
 Pagador (não conta); criador/merchant PF profissional ou PJ elegível; Business/API como extensão se houver procura. Premium apenas se serviço distinto justificar. Modelo de receita e motor são decisões pendentes.
 ## Gate
-Recuperar código/decisões, verificar domínio, definir proposta de valor, evitar duplicação, ratificar processador e entidade, comparar custo por cobrança e só então criar repo/backend/DB. Não inventar estado de produção.
+Recuperar código/decisões, verificar domínio, definir proposta de valor, evitar duplicação, ratificar processador e entidade, comparar custo por cobrança e só então definir e implementar backend/DB. Não inventar estado de produção.
 
