@@ -1,0 +1,8 @@
+# ADR-0005 — Execution round and risk controls
+Date: 2026-12-14. Status: proposed execution plan for Founder approval; prior ratified directions preserved. Public sanitized record.
+
+The Founder requests a complete engineering and deployment round. Recommended lead: Antigravity; Hermes independent runtime discovery, QA and operations. Single writer/release owner per repository and environment. Do not conflate a healthy endpoint with financial acceptance.
+Risk controls: implement a case-based suspension/reserve/hold design with contractual/legal basis, proportionate scope, amount/currency, evidence, reason, expiry/review, approval, audit, reconciliation and release. Reserved/held funds remain liabilities, not platform revenue. Proposed 35%/50% penalties are NOT approved for implementation or automatic deduction. Any penalty or loss recovery requires legal/contractual review and specific authorization. Observer does not control external funds. A reserve is not a substitute for onboarding, provider eligibility, or correct routing.
+Preserve existing production pilot, payment records, credentials and webhook configuration per Founder direction. Security incident remains open; no secret disclosure, monitor privately, defer rotation until explicitly authorized.
+[Master execution round](../missions/EXEC-001-FINANCIAL-ECOSYSTEM.md) defines gates and ownership. Preparation and non-production changes within assigned scope may proceed; production cutovers, schema changes, provider activation and financial actions require recorded applicable approvals.
+References: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075-59065082 ; https://support.stripe.com/questions/stripe-reserving-funds ; https://antigravity.google/docs/models/
