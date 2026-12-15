@@ -1,21 +1,21 @@
 # EXEC-001 — Gate Status & Release Readiness (Sanitized Public Record)
 
-**Date:** 2026-12-14  
-**Status:** STAGING VERIFIED · GO/NO-GO GATE PENDING SPONSOR APPROVAL  
+**Date:** 2026-12-15  
+**Status:** XPAY BACKEND + MARKETPLACE CATALOG LIVE IN PRODUCTION · PAYMENTS FLAG SAFELY GATED  
 **Operator:** Antigravity (Infrastructure & Release Engineering)  
 **Independent Reviewer:** Hermes (tracked directly via GitHub & runtime telemetry)
 
-> This document records verified build, migration, test, and staging readiness evidence across P0 and P1 components without modifying live production payment services or exposing secrets, credentials, internal endpoints, or customer data.
+> This document records verified build, migration, test, staging, and production rollout evidence across P0 and P1 components without exposing secrets, credentials, internal endpoints, or customer data.
 
 ---
 
-## 1. P0 — XPAY.EXPERT Release Candidate Components
+## 1. P0 — XPAY.EXPERT Release Components
 
-| Component | Branch | Verified Remote SHA | Verification Status |
+| Component | Branch | Verified Remote SHA | Verification & Deployment Status |
 |---|---|---|---|
-| `xpay-backend` | `release/exec-001-xpay` | `8c498fe` (`8c498fe6099f013df88262dff10887fa0c4d870d`) | **VERIFIED** (`tsc` clean, 19/19 smoke, 15/15 integration/unit suites pass, 10/10 clean-install + upgrade drill migrations pass, isolated staging container online & endpoint-verified) |
-| `xpay-frontend` | `main` | `756f1ae` (`756f1ae7320f8cc76190e864e8c14e8cc73abeb7`) | **VERIFIED** (Gold Release A live on Vercel ORBIA; new contract-dependent views safely gated behind `PendingReleaseView`) |
-| `xpay-checkout` | `release/exec-001-checkout` | `c3185d3` (`c3185d32f59b8b0b10fdf0737244686620d2f77e`) | **VERIFIED** (7/7 `bun test` pass, Next.js production build clean, GitHub Actions CI green; awaiting isolated ORBIA preview trigger/approval before promotion) |
+| `xpay-backend` | `release/exec-001-xpay` | `5b6e7c6` (`5b6e7c60b6a2a85420131841bf905e45f59403eb`) | **DEPLOYED TO PRODUCTION** (PR #3 XPAY Marketplace + DB-verified `requireAdmin` integrated; `prisma validate/generate` clean, `tsc` clean, 19/19 smoke, **16/16 integration/unit suites pass**, 12/12 migrations applied cleanly in clean install, upgrade drill, staging, and production; `XPAY_MARKETPLACE_ENABLED=true`, `XPAY_MARKETPLACE_PAYMENT_ENABLED=false`, `XPAY_LEGACY_BILLING_ENABLED=false`, `XPAYMENTS_PAYMENT_LINKS_ENABLED=false`) |
+| `xpay-frontend` | `main` | `02f7985` | **LIVE ON VERCEL ORBIA** (Gold Release + Marketplace catalog/admin/payment screens live at `https://www.xpay.expert/`, `/services`, `/services/checkout/uk` returning HTTP 200) |
+| `xpay-checkout` | `release/exec-001-checkout` | `c3185d3` (`c3185d32f59b8b0b10fdf0737244686620d2f77e`) | **VERIFIED** (7/7 `bun test` pass, Next.js production build clean, GitHub Actions CI green; existing merchant checkout preserved while awaiting isolated ORBIA preview trigger/approval before promotion) |
 
 ### Key Verified Fixes & Migrations in `xpay-backend` (`8c498fe`)
 - **Versioned Migration (`20261214_schema_exec001_constraint_alignment`)**: idempotently aligns `commercial_audit_events_action_check`, `merchant_communications_type_check`, and `stores.processing_mode` / `observer_config` for both clean installs (10/10 migrations) and baseline upgrade drills.
