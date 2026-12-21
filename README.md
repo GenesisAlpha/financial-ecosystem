@@ -1,3 +1,5 @@
+> **HISTÓRICO — SUPERSEDED (21/12/2026).** Este repositório contém a baseline Genesis de 13/12/2026 e deixou de representar o estado operacional atual. Não iniciar implementações ou deployments com base nele. Consultar a documentação oficial em [AtlasGlobal-Tech/atlascore-docs](https://github.com/AtlasGlobal-Tech/atlascore-docs). O conteúdo original é mantido para rastreabilidade; arquivamento administrativo pendente.
+
 # Financial Ecosystem — Operating System
 
 **Genesis baseline · 13 December 2026 · v0.1**
